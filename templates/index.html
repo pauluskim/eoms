@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EOMS — 딥러닝 기반 서비스</title>
+  <meta name="description" content="EOMS는 딥러닝을 활용한 서비스를 만드는 회사입니다. KAIST 출신 대표와 다양한 스타트업·대기업 경험을 바탕으로 AI 기반 제품을 개발합니다.">
+  <style>
+    :root{--accent:#0f62fe;--bg:#0b1020;--card:#0f1724;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:linear-gradient(180deg,#081129 0%, #071022 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#00c2ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#02203a}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:28px 0}
+    .hero-inner{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:20px;border-radius:12px}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;font-weight:600;text-decoration:none}
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:20px}
+    .card{background:rgba(255,255,255,0.03);padding:16px;border-radius:12px}
+    .profile{display:flex;gap:14px}
+    .profile img{width:120px;height:120px;border-radius:12px;object-fit:cover}
+    .timeline{display:flex;flex-direction:column;gap:12px}
+    .timeline .item{display:flex;gap:14px;align-items:flex-start}
+    .timeline .year{min-width:64px;font-weight:700;color:var(--accent)}
+    .project-title{font-weight:700}
+    .hero-photo{width:100%;height:220px;border-radius:12px;object-fit:cover}
+    .section{padding:30px 0}
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .project{border-radius:10px;overflow:hidden}
+    .project img{width:100%;height:140px;object-fit:cover;display:block}
+    .project .meta{padding:10px}
+    footer{padding:24px 0;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .projects-grid{grid-template-columns:repeat(1,1fr)}
+      .profile img{width:96px;height:96px}
+      h1{font-size:22px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">E</div>
+        <div>
+          <div style="font-weight:700">EOMS</div>
+          <div style="font-size:12px;color:var(--muted)">Deep Learning & AI Services</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">회사소개</a>
+        <a href="#works">프로젝트</a>
+        <a href="#vision">비전</a>
+        <a href="#contact">연락처</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="grid">
+            <div>
+              <h1>딥러닝으로 제품을 만드는 AI 엔지니어링 컴퍼니, <span style="color:var(--accent)">EOMS</span></h1>
+              <p class="lead">EOMS는 실전 프로젝트 경험을 바탕으로 검색·추천·대화형 AI 등 실용적인 딥러닝 서비스를 설계하고 구현합니다. 기술 중심의 제품 개발을 통해 사용자에게 가치있는 서비스를 제공합니다.</p>
+              <a class="cta" href="#works">프로젝트 보기</a>
+            </div>
+            <div>
+              <img class="hero-photo" src="{{ url_for('static', filename='building.jpeg') }}" alt="프로페셔널한 AI 관련 이미지">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="card">
+            <h2>대표 소개</h2>
+            <div class="profile" style="margin-top:12px">
+<!--              <img src="https://source.unsplash.com/400x400/?portrait,professional" alt="대표 사진" />-->
+              <div>
+                <p style="margin:0 0 6px"><strong>이름</strong> — 김 재 균</p>
+                <p style="margin:0 0 6px"><strong>학력</strong> — KAIST 학부 졸업, 수리과학과 · 전산학부 복수전공</p>
+                <p style="margin:0 0 6px"><strong>경력</strong> — 잡플래닛 초기 멤버로 창업/사업 경험을 쌓았고, 이후 NAVER와 COUPANG의 검색 조직에서 머신러닝 엔지니어로서 핵심 서비스를 개발해 왔습니다.</p>
+                <p style="margin:0;color:var(--muted)">실무에서의 제품 경험과 대규모 서비스 운영 경험을 바탕으로 EOMS를 이끌고 있습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section">
+        <div class="container">
+          <h2>주요 프로젝트 연혁</h2>
+          <div class="timeline" style="margin-top:12px">
+            <div class="item card">
+              <div class="year">2021</div>
+              <div>
+                <div class="project-title">Starlight — 광고 특화 인플루언서 검색</div>
+                <div style="color:var(--muted)">특정 광고 캠페인에 최적화된 인플루언서를 자동으로 탐색/평가하는 시스템을 구축했습니다. 딥러닝 기반의 콘텐츠·태그·성과 매칭 모델을 적용했습니다.</div>
+              </div>
+            </div>
+
+            <div class="item card">
+              <div class="year">2022</div>
+              <div>
+                <div class="project-title">Yaaho — 지역 기반 음성 SNS</div>
+                <div style="color:var(--muted)">음성 기반 소셜 네트워크 서비스로, 지역성을 결합한 추천 및 검색 기술을 적용해 사용자 연결성과 발견 경험을 높였습니다.</div>
+              </div>
+            </div>
+
+            <div class="item card">
+              <div class="year">2023</div>
+              <div>
+                <div class="project-title">서양인 대상 사주 서비스 (LLM 활용)</div>
+                <div style="color:var(--muted)">대형 언어 모델을 활용해 문화적 맥락을 반영한 개인화된 콘텐츠를 제공하는 서비스를 개발했습니다.</div>
+              </div>
+            </div>
+
+            <div class="item card">
+              <div class="year">2024–2025</div>
+              <div>
+                <div class="project-title">어르신 일자리 연구소</div>
+                <div style="color:var(--muted)">어르신들의 지속 가능한 일자리를 창출하기 위한 연구 및 파일럿 서비스를 운영했습니다. 기술과 사회적 가치를 결합한 프로젝트입니다.</div>
+              </div>
+            </div>
+
+            <div class="item card">
+              <div class="year">2026→</div>
+              <div>
+                <div class="project-title">AI Agent 기반 신규 사업 준비</div>
+                <div style="color:var(--muted)">대화형 에이전트 및 자동화된 워크플로우를 중심으로 한 제품을 준비하고 있습니다. 에이전트 아키텍처, 안전성, 사용자 경험을 핵심으로 설계합니다.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>기술과 접근</h2>
+          <div class="card" style="display:flex;gap:16px;flex-direction:column">
+            <p class="lead">EOMS는 프로덕트 중심의 딥러닝 엔지니어링을 핵심으로 합니다. 문제 정의에서 모델 설계, 데이터 파이프라인, 제품 통합, 운영까지 전 주기를 설계합니다.</p>
+
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <div style="min-width:180px;padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+                <strong>핵심 분야</strong>
+                <div style="color:var(--muted);margin-top:6px">추천·검색, 음성처리, 대화형 AI, LLM 응용</div>
+              </div>
+
+              <div style="min-width:180px;padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+                <strong>엔지니어링</strong>
+                <div style="color:var(--muted);margin-top:6px">데이터 파이프라인, 실험 인프라, 온라인 A/B, 모델 서빙</div>
+              </div>
+
+              <div style="min-width:180px;padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+                <strong>제품 철학</strong>
+                <div style="color:var(--muted);margin-top:6px">작동 가능한 모델, 사용자 중심 설계, 사회적 가치</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!--      <section class="section">-->
+<!--        <div class="container">-->
+<!--          <h2>프로젝트 샘플</h2>-->
+<!--          <div class="projects-grid" style="margin-top:12px">-->
+<!--            <div class="project card">-->
+<!--              <img src="https://source.unsplash.com/800x600/?influencer,media" alt="Starlight 프로젝트 이미지">-->
+<!--              <div class="meta">-->
+<!--                <div style="font-weight:700">Starlight (2021)</div>-->
+<!--                <div style="color:var(&#45;&#45;muted);font-size:14px">광고 특화 인플루언서 매칭</div>-->
+<!--              </div>-->
+<!--            </div>-->
+
+<!--            <div class="project card">-->
+<!--              <img src="https://source.unsplash.com/800x600/?voice,social" alt="Yaaho 프로젝트 이미지">-->
+<!--              <div class="meta">-->
+<!--                <div style="font-weight:700">Yaaho (2022)</div>-->
+<!--                <div style="color:var(&#45;&#45;muted);font-size:14px">지역 기반 음성 SNS</div>-->
+<!--              </div>-->
+<!--            </div>-->
+
+<!--            <div class="project card">-->
+<!--              <img src="https://source.unsplash.com/800x600/?ai,language" alt="LLM 사주 서비스 이미지">-->
+<!--              <div class="meta">-->
+<!--                <div style="font-weight:700">LLM 기반 사주 서비스 (2023)</div>-->
+<!--                <div style="color:var(&#45;&#45;muted);font-size:14px">문화적 맥락을 반영한 개인화</div>-->
+<!--              </div>-->
+<!--            </div>-->
+<!--          </div>-->
+<!--        </div>-->
+<!--      </section>-->
+
+      <section id="vision" class="section">
+        <div class="container">
+          <h2>비전</h2>
+          <div class="card">
+            <p>우리는 기술을 통해 실생활 문제를 해결하고, 지속 가능한 가치를 만드는 것을 목표로 합니다. 사용자와 사회에 긍정적인 영향을 주는 실용적 AI 제품을 만들겠습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>연락처</h2>
+          <div class="card" style="display:flex;flex-direction:column;gap:10px">
+            <div style="color:var(--muted)">관심 있는 협업, 채용 문의는 아래 이메일로 연락 주세요.</div>
+            <div style="font-weight:700">contact@eoms.ai</div>
+            <div style="margin-top:8px"><small style="color:var(--muted)">주소 및 상세 정보는 요청 시 제공됩니다.</small></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>&copy; EOMS — All rights reserved.</div>
+        <div style="color:var(--muted)">Designed for mobile & desktop</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
